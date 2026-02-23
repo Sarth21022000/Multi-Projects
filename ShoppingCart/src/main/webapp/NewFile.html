@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Shopping Web Page</title>
+ <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+        table {
+            width: 60%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #45a049;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        tbody{
+            background-color: #f9f9f9;
+        }
+        input[type="number"] {
+            width: 60px;
+            padding: 6px;
+        }
+        button[type="submit"] {
+            display: block;
+            width: 150px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+     <h1>Welcome to Amazon Mini</h1>
+     <form action="Cart.jsp" method="post">
+         <table>
+         <thead>
+             <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Quantity</th>
+             </tr>
+         </thead>
+         <tbody>
+             <tr>
+                <td>Laptop</td>
+                <td>1000</td>
+                <td><input type="number" name="i1" value="0" min="0"></td>
+             </tr>
+             <tr>
+                <td>Mobile</td>
+                <td>500</td>
+                <td><input type="number" name="i2" value="0" min="0"></td>
+             </tr>
+             <tr>
+                <td>Fridge</td>
+                <td>10000</td>
+                <td><input type="number" name="i3" value="0" min="0"></td>
+             </tr>
+             <tr>
+                <td>Television</td>
+                <td>5000</td>
+                <td><input type="number" name="i4" value="0" min="0"></td>
+             </tr>
+         </tbody>
+ 
+         </table>
+         <button type="submit">Add to cart</button>
+     </form>
+</body>
+</html>

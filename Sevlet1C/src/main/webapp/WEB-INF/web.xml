@@ -1,0 +1,18 @@
+<web-app>
+    <servlet>
+        <servlet-name>configureservlet</servlet-name>
+        <servlet-class>configureservlet</servlet-class>
+        <init-param>
+            <param-name>maxRetryAttempts</param-name>
+            <param-value>3</param-value> <!-- Default value: 3 -->
+        </init-param>
+        <init-param>
+            <param-name>fallbackMessage</param-name>
+            <param-value>Unable to perform action. Please try again later.</param-value> <!-- Default fallback message -->
+        </init-param>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>configureservlet</servlet-name>
+        <url-pattern>/configureservlet</url-pattern>
+    </servlet-mapping>
+</web-app>

@@ -1,0 +1,27 @@
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<form method= "post" action="Servlet1">
+<div>
+Name:<input type="text" name="username"><br>
+ <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required><br>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" required><br>
+        <label for="female">Female</label><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" required></textarea>
+        <input type="submit" name="submit">
+</div>
+</form>
+</body>
+</html>
